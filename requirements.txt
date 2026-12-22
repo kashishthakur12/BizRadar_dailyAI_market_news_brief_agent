@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-ollama
+feedparser
+requests
+rapidfuzz
+pydantic
+python-dotenv
+PyYAML

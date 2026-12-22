@@ -1,0 +1,51 @@
+*BizRadar AI Market Brief, 22 Dec 2026*
+
+1. *Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence*
+   Other | US | 5/5 | Grants.gov
+   Why: EPA funding for AI in water treatment systems
+   https://www.grants.gov/search-results-detail/364346
+
+2. *Qatar Investment Authority backs Anthropic’s record $13 billion round as AI firm hits $183 billion valuation*
+   Other | US | 5/5 | MENAbytes
+   Why: Qatar Investment Authority invests $13 billion in AI firm Anthropic, valuing it at $183 billion.
+   https://www.menabytes.com/anthropic-series-f
+
+3. *OpenAI wants partners for GPT-Ada, a powerful unreleased AI model*
+   Other | US | 5/5 | TechCrunch AI
+   Why: OpenAI seeks partners to test unreleased AI model GPT-Ada
+   https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model
+
+4. *Mitre Media is hiring: Tech Lead Full-Stack Rails Engineer*
+   Fintech | US | 4/5 | Remotive
+   Why: Seeking a Tech Lead to develop AI-driven tools for investors
+   https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746
+
+5. *Saudi vacation rental platform Gathern raises $72 million at a valuation of over $266 million, eyes IPO*
+   Other | GCC | 4/5 | MENAbytes
+   Why: Gathern plans to go public with an IPO
+   https://www.menabytes.com/gathern-series-b
+
+6. *Dubai’s Holo raises $22 million Series A to expand digital mortgage platform across GCC*
+   Fintech | US | 4/5 | MENAbytes
+   Why: Holo raises $22 million to expand digital mortgage platform across GCC
+   https://www.menabytes.com/holo-series-a
+
+7. *Saudi’s Zetta raises $12 million Series A to expand device subscription services for enterprises*
+   Other | GCC | 4/5 | MENAbytes
+   Why: Zetta expands device subscription services for enterprises
+   https://www.menabytes.com/zetta-series-a
+
+8. *Munify raises $3 million to serve Egyptian diaspora abroad and freelancers at home with cross-border banking*
+   Fintech | Other | 4/5 | MENAbytes
+   Why: Munify raises $3 million to build a cross-border neobank for Egyptian diaspora and local freelancers.
+   https://www.menabytes.com/munify-3-million
+
+9. *Saudi’s Orbii raises $3.6 million in Prosus-led seed to help banks and fintechs launch SME lending*
+   Fintech | GCC | 4/5 | MENAbytes
+   Why: Platform raises funding to help banks and fintechs launch SME lending with AI-powered credit infrastructure
+   https://www.menabytes.com/orbii-seed
+
+10. *Standard Chartered awards $35,000 to three women-led startups in Egypt*
+   Fintech | Other | 4/5 | Wamda
+   Why: Standard Chartered supports women-led fintech startups in Egypt
+   https://www.wamda.com/2026/12/standard-chartered-awards-35000-women-led-startups-egypt

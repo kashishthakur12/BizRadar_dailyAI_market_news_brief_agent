@@ -1,0 +1,5 @@
+rss:
+  - {name: Inc42, url: "https://inc42.com/feed/", region: India}
+  - {name: TechCrunch AI, url: "https://techcrunch.com/category/artificial-intelligence/feed/", region: US}
+  - {name: Wamda, url: "https://www.wamda.com/feed", region: GCC}
+  - {name: MENAbytes, url: "https://www.menabytes.com/feed/", region: GCC}
